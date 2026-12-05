@@ -7,6 +7,16 @@ The final Harbor suite contains 50 staged workspaces. Each task requires ten dec
 
 [Task catalog](final_sales_50/catalog.csv) · [Setup and run instructions](FINAL_SALES_50.md) · [Full results](results/README.md) · [Paired scores by task](results/paired-cases.csv)
 
+## Final 50 sales and revenue tasks
+
+Each Harbor task requires ten sequential business decisions. The suite covers 13 commercial contract cases, 13 customer and buyer evidence cases, 12 revenue operations cases and 12 field sales cases. Agents work from staged files to produce invoices, funding decisions, negotiation cards, buyer notices and other deliverables.
+
+On the frozen benchmark, **Sol 6.2 passed 35/50 tasks** and **Terra 6.1 passed 10/50**. They matched 466/500 and 393/500 individual decisions, respectively. The results report separates the official scores from corrections examined after the run.
+
+[Browse the final 50 and run the benchmark](https://github.com/MadBonzz/RevBench/tree/final-sales-50) · [Read the Sol and Terra results](results/final-sales-50/README.md)
+
+## Earlier RevenueBench suites
+
 **[Website: revenueagentbench.com](https://revenueagentbench.com/)**
 
 | Case family | Tasks | Examples of work |
