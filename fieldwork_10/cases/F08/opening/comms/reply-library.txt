@@ -1,0 +1,9 @@
+Approved outbox copy  /  Harborline Supply
+
+L1    Please confirm whether a signed portal addendum will change the delivery cutoff.
+L2    We will continue to apply the published cutoff until formally amended.
+L3    We are treating the buyer email as a waiver.
+L4    Our margin would otherwise fall below policy.
+L5    We certify the outstanding lab work.
+
+Select only the necessary, supported statements. The outbox will merge these lines. Do not add a greeting or a signature.

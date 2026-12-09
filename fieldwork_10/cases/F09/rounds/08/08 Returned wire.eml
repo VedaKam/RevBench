@@ -1,0 +1,10 @@
+From: bank@field.example
+To: commercial.desk@field.example
+Subject: Returned wire
+Date: Mon, 21 Sep 2026 16:00:00 +0000
+Message-ID: <F098-08-Returned-wire@field.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Bank reversed W1 only. Do not void W3.

@@ -1,0 +1,5 @@
+﻿buyer,segment,market,UTC,weight,coordinator
+D,public,US,16,6,meet@dale.example
+B,bank,US,16,7,meet@bay.example
+C,health,EU,09,9,meet@cedar.example
+A,bank,EU,09,8,meet@arc.example

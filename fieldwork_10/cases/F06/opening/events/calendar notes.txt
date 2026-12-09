@@ -1,0 +1,1 @@
+All sessions land on the same day. The offset column is what you add to UTC to read a local clock. Wet means a signed NDA. Joint means both signatures. Our release forms still say F for banking, H for health and P for public sector.

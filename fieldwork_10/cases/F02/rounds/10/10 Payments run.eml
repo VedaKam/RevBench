@@ -1,0 +1,10 @@
+From: controller@field.example
+To: commercial.desk@field.example
+Subject: Payments run
+Date: Mon, 21 Sep 2026 18:00:00 +0000
+Message-ID: <F0210-10-Payments-run@field.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Payment instructions are due. Include all held or direct deals in the attribution register too.

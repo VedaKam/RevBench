@@ -1,0 +1,10 @@
+From: controller@field.example
+To: commercial.desk@field.example
+Subject: Week close
+Date: Sat, 26 Sep 2026 18:00:00 +0000
+Message-ID: <F0310-10-Week-close@field.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Sales marked Q2 in the CRM on day 26. There is no second order.

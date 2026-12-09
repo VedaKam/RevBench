@@ -1,0 +1,1 @@
+Advice number W3. The bank confirmed at clearing that the original remitter and reference in the pending file should carry over. This is the pending item settling, not a second transfer.

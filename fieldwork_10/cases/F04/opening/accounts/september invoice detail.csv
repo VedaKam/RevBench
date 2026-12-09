@@ -1,0 +1,10 @@
+﻿bill,rev,acct,line,type,usd,posting
+847,1,Elm,2,one time,1800,booked
+846,2,Mesa,1,platform,8500,draft
+846,1,Mesa,2,adjust platform,(500),booked
+846,1,Mesa,1,platform,8500,booked
+846,1,Mesa,3,care,400,booked
+845,2,Harp,1,platform,10000,booked
+845,2,Harp,2,care,2000,booked
+845,1,Harp,1,platform,12000,booked
+847,1,Elm,1,platform,5000,booked

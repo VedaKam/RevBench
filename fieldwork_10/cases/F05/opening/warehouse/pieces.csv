@@ -1,0 +1,13 @@
+﻿pick,area,time,version
+22-B,rig,03:00,book
+22-D,dock,00:20,book
+22-C,dock,00:20,book
+22-C,rig,03:40,book
+22-D,rig,02:40,book
+22-A,rig,02:30,book
+21-E,dock,00:10,book
+22-A,dock,02:30,book
+22-B,dock,01:00,book
+22-A,rig,01:00,trial
+22-E,rig,04:30,book
+22-E,dock,00:30,book

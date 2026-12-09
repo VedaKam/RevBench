@@ -1,0 +1,1 @@
+Operations marked W2 as the survivor based on pipeline amount when the nightly merge ran. The job ignores agreement execution. Legal asked that the sellers reconcile signed documents before publishing any roll-up.

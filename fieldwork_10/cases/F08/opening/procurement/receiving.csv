@@ -1,0 +1,11 @@
+﻿sku,type,amount,currency,lane
+F,rebate,(70),USD,live
+E,factory,7500,USD,live
+F,rebate,(250),USD,negotiating
+D,factory,6500,EUR,live
+D,freight,150,USD,live
+B,factory,6800,USD,live
+C,factory,6000,EUR,live
+A,freight,200,USD,live
+F,factory,6700,EUR,live
+A,factory,6000,EUR,live

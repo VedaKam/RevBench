@@ -1,0 +1,5 @@
+﻿firm,effective day,tier,notices
+Oak,12,Gold,claims@oak.example
+Pine,1,Gold,pay@pine.example
+Oak,1,Core,claims@oak.example
+Pine,14,Core,pay@pine.example

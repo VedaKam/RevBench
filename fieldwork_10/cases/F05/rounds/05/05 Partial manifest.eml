@@ -1,0 +1,10 @@
+From: carrier@field.example
+To: commercial.desk@field.example
+Subject: Partial manifest
+Date: Mon, 21 Sep 2026 13:00:00 +0000
+Message-ID: <F055-05-Partial-manifest@field.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Manifest M4 signed for C only. Pick sheets for A and D are still tentative.

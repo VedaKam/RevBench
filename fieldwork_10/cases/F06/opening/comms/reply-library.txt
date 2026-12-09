@@ -1,0 +1,9 @@
+Approved outbox copy  /  Aster & Finch
+
+V1    We can schedule a private reference conversation.
+V2    We can offer an anonymized written pack.
+V3    No private session is available in this window.
+V4    The call can be recorded.
+V5    We will disclose the reference name in this invitation.
+
+Select only the necessary, supported statements. The outbox will merge these lines. Do not add a greeting or a signature.

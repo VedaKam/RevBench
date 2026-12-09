@@ -1,0 +1,8 @@
+August sample for the new bank feed
+
+Trace 88 S   $900, tax component $50
+Trace 88 S   $900, tax component $50   [page 2 repeated its header item]
+Trace 89 S   ($100), tax component zero
+Trace 90 Q   $250, tax component zero
+
+Signed August bank tie-out   $800 cleared including $50 of tax. Trace 90 still waiting to settle. September uses this same bank. Only the five listed sales are Larkspur work.

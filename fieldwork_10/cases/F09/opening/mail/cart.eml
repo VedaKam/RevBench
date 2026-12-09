@@ -1,0 +1,10 @@
+From: fulfilment@field.example
+To: commercial.desk@field.example
+Subject: Unsaved orders
+Date: Mon, 21 Sep 2026 08:00:00 +0000
+Message-ID: <F090-cart@field.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+A7 for Maple $1,100. B8 for Mint $1,400. Both waiting. Please evaluate individually until a release is recorded.

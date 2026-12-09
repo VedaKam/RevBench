@@ -1,0 +1,6 @@
+﻿route,buyer,seller,condition,scheduled September
+W1,Y,N,-,29
+W2,N,N,-,28
+W3,Y,Y,inspection,30
+W5,Y,Y,-,27
+W4,Y,Y,-,29

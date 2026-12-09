@@ -1,0 +1,6 @@
+﻿ref,region,audience,local hour,offset,release
+R3,US,F P,12,-4,joint
+R4,US,F,09,-7,draft
+R2,EU,F,10,+1,joint
+R1,EU,F H,11,+2,joint
+R5,US,P,11,-5,joint

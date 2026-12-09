@@ -1,0 +1,7 @@
+﻿packet,label,through,state
+X4,A+D,28,seal
+X8,F,30,seal
+X7,E,25,seal
+X5,B,31,seal
+X9,C,35,reader
+X6,C,26,seal

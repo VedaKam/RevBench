@@ -1,0 +1,12 @@
+﻿invoice,seq,item,extension USD,status
+J3,1,goods,"2,500",posted
+J1,1,goods,"6,000",posted
+J4,1,goods,"4,000",posted
+J6,1,goods,"5,000",proposed
+J1,2,freight,300,posted
+J2,1,goods,"5,000",posted
+J7,1,goods,600,posted
+J2,3,freight,125,posted
+J4,2,goods rebate,(800),proposed
+J5,1,service,"2,000",posted
+J2,2,goods rebate,(500),posted

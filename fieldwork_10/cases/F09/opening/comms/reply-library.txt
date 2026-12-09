@@ -1,0 +1,9 @@
+Approved outbox copy  /  Cairn Wholesale
+
+D1    Please remit the uncontested overdue principal.
+D2    We have excluded the balance under formal review.
+D3    Your affiliate still has outstanding invoices.
+D4    Please settle the full disputed balance immediately.
+D5    New orders have unconditional approval.
+
+Select only the necessary, supported statements. The outbox will merge these lines. Do not add a greeting or a signature.

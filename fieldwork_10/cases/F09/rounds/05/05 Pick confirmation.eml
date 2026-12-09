@@ -1,0 +1,10 @@
+From: warehouse@field.example
+To: commercial.desk@field.example
+Subject: Pick confirmation
+Date: Mon, 21 Sep 2026 13:00:00 +0000
+Message-ID: <F095-05-Pick-confirmation@field.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+A7 formally released, still unbilled. No release on B8.

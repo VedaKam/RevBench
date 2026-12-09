@@ -1,0 +1,9 @@
+Approved outbox copy  /  Birch Trade
+
+B1    A recovery is due because eligible returns reduced the retrospective rebate.
+B2    We will settle your pool separately.
+B3    We have offset the shortfall against another distributor.
+B4    The advance is forgiven.
+B5    The progressive rate has been withdrawn.
+
+Select only the necessary, supported statements. The outbox will merge these lines. Do not add a greeting or a signature.

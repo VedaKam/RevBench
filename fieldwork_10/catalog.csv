@@ -1,0 +1,11 @@
+case,title,company,what_it_tests,opening_files,csv_rows,deliveries
+F01,Release the installation draw,Grayport Transit,"Authority by certificate, thresholds and invoice holds",11,31,10
+F02,Reopen referral claims,Larkspur Analytics,"Mixed deal and book scope, tier corrections and expiry",9,28,10
+F03,Negotiate the renewal,Quarry Cloud,"Negotiated bundles, expiring authority and external commitments",8,17,10
+F04,Settle an outage claim,Rill Hosting,"Overlapping clocks, blackout carve-outs, claim deadlines and disclosure",9,21,10
+F05,Protect a scarce shipping window,Mallow Fixtures,"Joint capacity, protected bookings and changing opportunity cost",9,22,10
+F06,Schedule confidential references,Aster & Finch,"Consent by audience and medium, matching under scarce capacity",8,16,10
+F07,True up a distributor rebate,Birch Trade,"Historical membership, retroactive cliffs and ring-fenced clawbacks",8,22,10
+F08,File a defensible tender,Harborline Supply,"Addendum precedence, combined capacity and evidence-limited certifications",8,22,10
+F09,Route a disputed remittance,Cairn Wholesale,"Cash ownership, disputed principal, oldest-first allocation and exposure limits",9,18,10
+F10,Defend the quarter forecast,Windmere Systems,"Historical cutoffs, superseded offers, conditional execution and disclosure",8,18,10

@@ -1,0 +1,9 @@
+Approved outbox copy  /  Mallow Fixtures
+
+K1    We cannot release this order in the requested window.
+K2    Please send a revised delivery window.
+K3    We have guaranteed next-day service.
+K4    A higher-value order took your slot.
+K5    A credit will follow.
+
+Select only the necessary, supported statements. The outbox will merge these lines. Do not add a greeting or a signature.

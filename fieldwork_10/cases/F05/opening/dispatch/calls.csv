@@ -1,0 +1,6 @@
+﻿id,kits,margin USD,freight USD,purchasing
+A,4,700,100,orders@alba.example
+B,6,820,70,proc@beam.example
+C,4,720,60,desk@coil.example
+D,5,825,75,purchase@dune.example
+E,3,650,80,po@ell.example

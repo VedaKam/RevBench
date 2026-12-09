@@ -1,0 +1,12 @@
+Approved outbox copy  /  Quarry Cloud
+
+S1    We can invoice annually upfront.
+S2    The quote uses quarterly collections.
+S3    Payment is due in 45 days.
+S4    Payment is due in 60 days.
+S5    The Lab package is included.
+S6    No services are bundled.
+S7    Our delegation expires this week.
+S8    The Start service is included.
+
+Select only the necessary, supported statements. The outbox will merge these lines. Do not add a greeting or a signature.

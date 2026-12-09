@@ -1,0 +1,9 @@
+﻿handle,sheet,credit USD,clinic,edition,seal
+TX-1,main,"5,000",Lab,1,executed
+NY-3,main,0,Lab,1,executed
+NY-5,main,0,Start,1,executed
+NY-2,main,0,none,1,executed
+NY-4,main,0,none,1,executed
+NY-3,main,0,none,2,circulating
+NY-1,main,0,Start,1,executed
+NY-1,main,"3,000",none,2,executed

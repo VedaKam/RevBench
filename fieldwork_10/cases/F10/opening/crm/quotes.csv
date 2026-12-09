@@ -1,0 +1,8 @@
+﻿route,rev,state,client,work,seats,unit monthly,currency,permanent pct,setup
+W3,1,sent,M1,Edge,50,20,EUR,10,500
+W1,2,sent,M1,Core,80,10,USD,0,1200
+W5,1,sent,S3,Ops,40,25,USD,0,8000
+W1,1,sent,M1,Core,70,10,USD,0,1200
+W1,3,draft,M1,Core,140,10,USD,0,0
+W4,1,sent,N2,Core,100,12,USD,0,0
+W2,1,sent,M-01,Core,100,10,USD,0,500

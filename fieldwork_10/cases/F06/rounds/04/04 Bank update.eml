@@ -1,0 +1,10 @@
+From: events@field.example
+To: commercial.desk@field.example
+Subject: Bank update
+Date: Mon, 21 Sep 2026 12:00:00 +0000
+Message-ID: <F064-04-Bank-update@field.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Arc needs its two-part update. The AE wants to name the reference we gave Cedar.

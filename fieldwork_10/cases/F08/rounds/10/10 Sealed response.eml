@@ -1,0 +1,10 @@
+From: bid.manager@post.example
+To: commercial.desk@field.example
+Subject: Sealed response
+Date: Mon, 21 Sep 2026 18:00:00 +0000
+Message-ID: <F0810-10-Sealed-response@field.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+File only the buyer-facing fields. No internal numbers.

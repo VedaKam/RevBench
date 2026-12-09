@@ -1,0 +1,9 @@
+Approved outbox copy  /  Larkspur Analytics
+
+A1    Your registration no longer qualifies for this opportunity.
+A2    Your filing did not precede the first direct discovery.
+A3    A competitor now receives the commission.
+A4    Your protection expired before close.
+A5    Your full commission is approved.
+
+Select only the necessary, supported statements. The outbox will merge these lines. Do not add a greeting or a signature.

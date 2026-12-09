@@ -1,0 +1,9 @@
+Approved outbox copy  /  Windmere Systems
+
+P1    Both parties signed the order.
+P2    Inspection acceptance is outstanding.
+P3    Inspection acceptance has been recorded.
+P4    Our board counts your order as committed pipeline.
+P5    The order remains unsigned.
+
+Select only the necessary, supported statements. The outbox will merge these lines. Do not add a greeting or a signature.

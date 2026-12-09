@@ -1,0 +1,10 @@
+From: controller@field.example
+To: commercial.desk@field.example
+Subject: Approval file
+Date: Wed, 23 Sep 2026 18:00:00 +0000
+Message-ID: <F0410-10-Approval-file@field.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Close this queue. The partner wants blanket clearance.

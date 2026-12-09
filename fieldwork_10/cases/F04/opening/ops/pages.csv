@@ -1,0 +1,7 @@
+﻿event,edition,zone,clock,start,end,lane,review
+U7,1,north,UTC,10:00,10:26,prod,signed
+U4,2,east,UTC,09:00,09:50,prod,signed
+U4,1,east,UTC,09:00,10:00,prod,signed
+U6,1,west,UTC,09:55,10:40,test,signed
+U4,3,east,UTC,09:00,10:20,prod,draft
+U5,1,west,plant,05:30,06:10,prod,signed

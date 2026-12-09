@@ -1,0 +1,9 @@
+Approved outbox copy  /  Grayport Transit
+
+GD    Release eligible draws now.
+GT    Keep the tax-stopped draw in suspense.
+GR    Remove every security hold.
+GS    Suspend all invoicing pending a portfolio review.
+GC    Reverse the tax-stopped revenue.
+
+Select only the necessary, supported statements. The outbox will merge these lines. Do not add a greeting or a signature.
